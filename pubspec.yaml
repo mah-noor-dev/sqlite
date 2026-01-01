@@ -1,0 +1,28 @@
+name: sqlite
+description: "A Flutter app using local SQLite database."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # SQLite & Path dependencies for local database
+  sqflite: ^2.3.0
+  path: ^1.8.0
+
+  # Cupertino icons for iOS style icons (optional)
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
